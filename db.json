@@ -1,0 +1,360 @@
+{
+  "mahasiswa": [
+    {
+      "nim": "A11.2020.00001",
+      "nama": "Andii",
+      "status": false,
+      "id": "1"
+    },
+    {
+      "nim": "A11.2020.00002",
+      "nama": "Budii",
+      "status": true,
+      "id": "2"
+    },
+    {
+      "nim": "A11.2020.00003",
+      "nama": "Cahyo",
+      "status": true,
+      "id": "3"
+    },
+    {
+      "nim": "A11.2020.00004",
+      "nama": "Dedi",
+      "status": true,
+      "id": "4"
+    },
+    {
+      "nim": "A11.2020.00005",
+      "nama": "Eko",
+      "status": true,
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "nama": "Fajar",
+      "nim": "A11.2020.00006",
+      "maxSks": 24
+    },
+    {
+      "id": "7",
+      "nama": "Galih",
+      "nim": "A11.2020.00007",
+      "maxSks": 24
+    },
+    {
+      "id": "8",
+      "nama": "Hadi",
+      "nim": "A11.2020.00008",
+      "maxSks": 24
+    },
+    {
+      "id": "9",
+      "nama": "Indra",
+      "nim": "A11.2020.00009",
+      "maxSks": 24
+    },
+    {
+      "id": "10",
+      "nama": "Joko",
+      "nim": "A11.2020.00010",
+      "maxSks": 24
+    },
+    {
+      "id": "11",
+      "nama": "Kevin",
+      "nim": "A11.2020.00011",
+      "maxSks": 24
+    }
+  ],
+  "dosen": [
+    {
+      "nidn": "0123456781",
+      "nama": "Dr. Ahmadd",
+      "status": true,
+      "id": "1"
+    },
+    {
+      "nidn": "0123456782",
+      "nama": "Dr. Sitii",
+      "status": true,
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "nidn": "0123456783",
+      "nama": "Dr. Budi",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "nidn": "0123456784",
+      "nama": "Dr. Dewii",
+      "status": true,
+      "id": "4"
+    },
+    {
+      "nidn": "0123456785",
+      "nama": "Dr. Dimas",
+      "status": true,
+      "id": "5"
+    },
+    {
+      "id": "6",
+      "nidn": "0123456786",
+      "nama": "Dr. Rina",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": "7",
+      "nidn": "0123456787",
+      "nama": "Dr. Yoga",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": "8",
+      "nidn": "0123456788",
+      "nama": "Dr. Yuni",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": "9",
+      "nidn": "0123456789",
+      "nama": "Dr. Wahyu",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": "10",
+      "nidn": "0123456790",
+      "nama": "Dr. Putri",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": "11",
+      "nidn": "0123456791",
+      "nama": "Dr. Rizky",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "id": "12",
+      "nidn": "0123456792",
+      "nama": "Dr. Farhan",
+      "status": true,
+      "maxSks": 12
+    },
+    {
+      "nidn": "2563789327",
+      "nama": "dscjbjsdkcbjdsc",
+      "status": true,
+      "id": "Bsk7OU0FNrg"
+    },
+    {
+      "nidn": "978867565",
+      "nama": "wecsdcdsc ",
+      "status": true,
+      "id": "hP0VeRhyj0k"
+    },
+    {
+      "nidn": "67544343",
+      "nama": "erfervef",
+      "status": true,
+      "id": "y0-supyMg5Q"
+    }
+  ],
+  "matakuliah": [
+    {
+      "id": "1",
+      "kode": "IF101",
+      "nama": "Pemrograman Web",
+      "sks": 3
+    },
+    {
+      "id": "2",
+      "kode": "IF102",
+      "nama": "Basis Data",
+      "sks": 3
+    },
+    {
+      "id": "3",
+      "kode": "IF103",
+      "nama": "Struktur Data",
+      "sks": 3
+    },
+    {
+      "id": "4",
+      "kode": "IF104",
+      "nama": "Algoritma",
+      "sks": 3
+    },
+    {
+      "kode": "IF107",
+      "nama": "Rekayasa Perangkat Lunakk",
+      "sks": 3,
+      "id": "7"
+    },
+    {
+      "id": "8",
+      "kode": "IF108",
+      "nama": "Kecerdasan Buatan",
+      "sks": 3
+    },
+    {
+      "id": "9",
+      "kode": "IF109",
+      "nama": "Data Mining",
+      "sks": 3
+    },
+    {
+      "id": "10",
+      "kode": "IF110",
+      "nama": "Keamanan Informasi",
+      "sks": 3
+    },
+    {
+      "id": "11",
+      "kode": "IF111",
+      "nama": "Cloud Computing",
+      "sks": 3
+    },
+    {
+      "id": "12",
+      "kode": "IF112",
+      "nama": "Mobile Programming",
+      "sks": 3
+    },
+    {
+      "kode": "IF106",
+      "nama": "WJhjcsdc",
+      "sks": "4",
+      "id": "hpH1HFELig0"
+    }
+  ],
+  "kelas": [
+    {
+      "namaKelas": "Pemrograman Web A",
+      "matakuliahId": "2",
+      "dosenId": "1",
+      "mahasiswaIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "namaKelas": "Basis Data A",
+      "matakuliahId": "2",
+      "dosenId": "2",
+      "mahasiswaIds": [
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "namaKelas": "Struktur Data A",
+      "matakuliahId": "3",
+      "dosenId": "3",
+      "mahasiswaIds": [
+        "7",
+        "8",
+        "9",
+        "2",
+        "3"
+      ],
+      "id": "3"
+    },
+    {
+      "namaKelas": "Algoritma A",
+      "matakuliahId": "4",
+      "dosenId": "4",
+      "mahasiswaIds": [
+        "10",
+        "11",
+        "12",
+        "1",
+        "2"
+      ],
+      "id": "4"
+    },
+    {
+      "namaKelas": "wecwergfwt4grt",
+      "matakuliahId": "2",
+      "dosenId": "5",
+      "mahasiswaIds": [
+        "4",
+        "3"
+      ],
+      "id": "M6PLTy-SyV4"
+    },
+    {
+      "namaKelas": "yywywywy",
+      "matakuliahId": "11",
+      "dosenId": "12",
+      "mahasiswaIds": [
+        "5",
+        "6"
+      ],
+      "id": "eid3IETnL3M"
+    },
+    {
+      "namaKelas": "dfvfdv",
+      "matakuliahId": "3",
+      "dosenId": "8",
+      "mahasiswaIds": [
+        "4"
+      ],
+      "id": "z2IxlrcCMxw"
+    }
+  ],
+  "user": [
+    {
+      "id": "1",
+      "name": "Admin 1",
+      "email": "admin@mail.com",
+      "password": "admin123",
+      "role": "admin",
+      "permissions": [
+        "dashboard",
+        "mahasiswa",
+        "dosen",
+        "matakuliah",
+        "kelas",
+        "user"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Mahasiswa 1",
+      "email": "mahasiswa@mail.com",
+      "password": "mahasiswa123",
+      "role": "mahasiswa",
+      "permissions": [
+        "mahasiswa"
+      ]
+    },
+    {
+      "id": "YZtcradxs-A",
+      "name": "rama",
+      "email": "rama@gmail.com",
+      "password": "rama123",
+      "role": "operator",
+      "permissions": [
+        "dashboard",
+        "mahasiswa",
+        "dosen",
+        "matakuliah",
+        "kelas"
+      ]
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
